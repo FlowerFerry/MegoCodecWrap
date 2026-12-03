@@ -1,0 +1,20 @@
+
+#ifndef MGCW_COLSPC_ENUM
+#define MGCW_COLSPC_ENUM(CLASS, NAME, NUMBER)
+#endif
+
+MGCW_COLSPC_ENUM(MGCW_COLSPC, RGB, 0) ///< Order of coefficients is actually GBR; also IEC 61966-2-1 (sRGB), YZX, and SMPTE ST 428-1
+MGCW_COLSPC_ENUM(MGCW_COLSPC, BT709, 1) ///< ITU-R BT709; also ITU-R BT1361 / IEC 61966-2-4 xvYCC709 / derived in SMPTE RP 177 Annex B
+MGCW_COLSPC_ENUM(MGCW_COLSPC, UNSPECIFIED, -1) ///< Unspecified color space
+MGCW_COLSPC_ENUM(MGCW_COLSPC, RESERVED, 3) ///< Reserved for future use by ITU-T and ISO/IEC
+MGCW_COLSPC_ENUM(MGCW_COLSPC, FCC, 4) ///< FCC Title 47 Code of Federal Regulations 73.682 (a)(20)
+MGCW_COLSPC_ENUM(MGCW_COLSPC, BT470BG, 5) ///< ITU-R BT601-6 625 / ITU-R BT1358 625 / ITU-R BT1700 625 PAL & SECAM / IEC 61966-2-4 xvYCC601
+MGCW_COLSPC_ENUM(MGCW_COLSPC, SMPTE170M, 6) ///< ITU-R BT601-6 525 / ITU-R BT1358 525 / ITU-R BT1700 NTSC / functionally identical to BT470BG
+MGCW_COLSPC_ENUM(MGCW_COLSPC, SMPTE240M, 7) ///< Derived from SMPTE 170M primaries and D65 white point; 170M is derived from BT470 System M's primaries
+MGCW_COLSPC_ENUM(MGCW_COLSPC, YCGCO, 8) ///< Used by Dirac / VC-2 and H.264 FRext; see ITU-T SG16
+MGCW_COLSPC_ENUM(MGCW_COLSPC, BT2020_NCL, 9) ///< ITU-R BT2020 non-constant luminance system
+MGCW_COLSPC_ENUM(MGCW_COLSPC, BT2020_CL, 10) ///< ITU-R BT2020 constant luminance system
+MGCW_COLSPC_ENUM(MGCW_COLSPC, SMPTE2085, 11) ///< SMPTE ST 2085, Y'D'zD'x
+MGCW_COLSPC_ENUM(MGCW_COLSPC, CHROMA_DERIVED_NCL, 12) ///< Chromaticity-derived non-constant luminance system
+MGCW_COLSPC_ENUM(MGCW_COLSPC, CHROMA_DERIVED_CL, 13) ///< Chromaticity-derived constant luminance system
+MGCW_COLSPC_ENUM(MGCW_COLSPC, ICTCP, 14) ///< ITU-R BT.2100-0, ICtCp

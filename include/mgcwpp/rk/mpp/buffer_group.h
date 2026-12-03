@@ -1,6 +1,6 @@
 
-#ifndef MMCWPP_RK_MPP_BUFFER_GROUP_H_INCLUDED
-#define MMCWPP_RK_MPP_BUFFER_GROUP_H_INCLUDED
+#ifndef MGCWPP_RK_MPP_BUFFER_GROUP_H_INCLUDED
+#define MGCWPP_RK_MPP_BUFFER_GROUP_H_INCLUDED
 
 extern "C" {
 #include <mpp_buffer.h>
@@ -8,7 +8,7 @@ extern "C" {
 
 #include <utility>
 
-namespace mmcwpp {
+namespace mgcwpp {
 namespace rk {
 namespace mpp {
 
@@ -58,4 +58,4 @@ private:
 }
 }
 
-#endif // !MMCWPP_RK_MPP_BUFFER_GROUP_H_INCLUDED
+#endif // !MGCWPP_RK_MPP_BUFFER_GROUP_H_INCLUDED

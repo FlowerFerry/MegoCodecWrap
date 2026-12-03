@@ -1,6 +1,6 @@
 
-#ifndef MMCWPP_RK_MPP_PACKET_H_INCLUDED
-#define MMCWPP_RK_MPP_PACKET_H_INCLUDED
+#ifndef MGCWPP_RK_MPP_PACKET_H_INCLUDED
+#define MGCWPP_RK_MPP_PACKET_H_INCLUDED
 
 extern "C" {
 #include <mpp_packet.h>
@@ -9,7 +9,7 @@ extern "C" {
 #include <tuple>
 #include <utility>
 
-namespace mmcwpp {
+namespace mgcwpp {
 namespace rk {
 namespace mpp {
 
@@ -81,4 +81,4 @@ private:
 }
 }
 
-#endif // !MMCWPP_RK_MPP_PACKET_H_INCLUDED
+#endif // !MGCWPP_RK_MPP_PACKET_H_INCLUDED
